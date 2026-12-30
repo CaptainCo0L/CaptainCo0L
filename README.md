@@ -1,92 +1,50 @@
-<!--
-  GitHub Profile README for CaptainCo0L
-  Save this file in the public repository named exactly: CaptainCo0L
--->
-
 <div align="center">
 
 # Hey, I'm Aswin 👋
 
-### IT Professional · Software Testing · Linux · Python
+### QA engineer moving into security · Kochi, India
+
+**Open to SOC / security analyst roles**
 
 <p>
-  <a href="https://github.com/CaptainCo0L">
-    <img src="https://img.shields.io/badge/GitHub-CaptainCo0L-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-  <a href="https://www.linkedin.com/in/aswin-sunil80/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
+  <a href="https://captainco0l.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-View-2E8B57?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://captainco0l.github.io/portfolio/assets/Aswin-Sunil-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-B22222?style=for-the-badge" alt="CV (PDF)" /></a>
+  <a href="https://www.linkedin.com/in/aswin-sunil80/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
-*Curious about how things work. Always learning, testing, and building.*
-
 </div>
 
----
+## About me
 
-## 👨‍💻 About Me
+I spent three years automating regression tests for Fortune 500 applications. That work taught me what "normal" looks like, so I'd notice when something wasn't. Now I'm applying the same instinct to security: training at Offenso Academy, running a Wazuh SIEM on my home network, and breaking into lab machines to learn what the alerts should have looked like.
 
-I'm an IT professional with a background in **software testing** and an interest in **Linux, Python, automation, and cybersecurity**. I enjoy exploring technology hands-on, solving practical problems, and documenting what I learn through projects.
+## Security work
 
-- 🧪 Interested in software quality, testing, and automation
-- 🐧 Exploring Linux and open-source tools
-- 🐍 Using Python for programming and scripting
-- 🔧 Using Git and GitHub to manage and share code
-- 🔐 Learning more about cybersecurity and system security
+### 🛡️ [Pi-hole DNS Threat Detector](https://github.com/CaptainCo0L/log-analyzer-threat-detector)
 
-## 🧰 Tools & Technologies
+Watches a home network's DNS queries in near real time and flags signs of tunneling, DGA malware, beaconing, DoH bypass and never-seen devices. Urgent alerts go to Telegram and the rest to a daily digest. Every rule has positive, negative and boundary tests.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Software%20Testing-2E8B57?style=for-the-badge" alt="Software Testing" />
-</p>
+**Stack:** Python (standard library) · Pi-hole v6 API · Docker
 
-## 🚀 Featured Projects
+### 🔍 Home lab
 
-### 🏫 [Studio Manager](https://github.com/CaptainCo0L/studio-manager)
-A self-hosted management app for an art class, covering schedules, attendance, fees, payments, and a parent portal.
+- **Wazuh SIEM** collecting logs from Windows Server and Windows 10 machines, with a Kali box generating the attack traffic
+- **Six boot2root machines rooted:** CryptoBank, GreenOptic, HF2019-Linux, Metasploitable, pwnlab and SickOS
+- **HF2019-Linux, written up end to end:** [pentest report (PDF)](https://captainco0l.github.io/portfolio/assets/HF2019-Linux-pentest-report.pdf) · [walkthrough on Medium](https://medium.com/p/e8e2504acb8f)
 
-**Project stack:** FastAPI · React · PostgreSQL · Docker
+## Also built
 
-### 💣 [Bomberman](https://github.com/CaptainCo0L/bomberman)
-A 4-player arcade Bomberman game built with Rust and the Bevy game engine, featuring AI opponents, power-ups, destructible arenas, and synthesized audio.
+| Project | What it is | Built with |
+|---|---|---|
+| [Studio Manager](https://github.com/CaptainCo0L/studio-manager) | Self-hosted app for running an art class: schedules, attendance, fees and a parent portal | FastAPI, React, PostgreSQL, Docker |
+| [Bomberman](https://github.com/CaptainCo0L/bomberman) | 4-player arcade game with AI bots, and no asset files: graphics and sound are generated in code | Rust, Bevy |
+| [TuneLens](https://github.com/CaptainCo0L/tunelens) | Inspects audio files and audits music libraries (in progress) | Rust |
+| [Vault Repo Sync](https://github.com/CaptainCo0L/vault-repo-sync) | Claude Code skills that keep an Obsidian vault in step with my Git repos | PowerShell |
+| [BRAVIA DTS-HD over eARC](https://github.com/CaptainCo0L/bravia-dtshd-earc) | Investigation into why a Sony TV's own apps send DTS-HD MA as plain DTS | Shell |
 
-**Project stack:** Rust · Bevy
+## Toolbox
 
-### 🧠 [Vault Repo Sync](https://github.com/CaptainCo0L/vault-repo-sync)
-A set of tools for connecting Git repository activity with an Obsidian vault, helping keep project notes up to date and identify relationships between projects.
-
-**Project area:** Git · Obsidian · Developer workflow automation
-
-### 🔢 [Lumen Sudoku](https://github.com/CaptainCo0L/lumen-sudoku)
-Explore the repository for my Lumen Sudoku project.
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=CaptainCo0L&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics for CaptainCo0L" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaptainCo0L&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages for CaptainCo0L" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=CaptainCo0L&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for CaptainCo0L" />
-</div>
-
-## 🌱 What I'm Exploring
-
-- Improving my Linux and Python skills
-- Learning more about test automation and software quality
-- Building practical projects and documenting what I learn
-- Developing my understanding of cybersecurity
-
-## 🤝 Let's Connect
-
-- **GitHub:** [@CaptainCo0L](https://github.com/CaptainCo0L)
-- **LinkedIn:** [Aswin Sunil](https://www.linkedin.com/in/aswin-sunil80/)
-
----
-
-<div align="center">
-  <i>Keep learning. Keep building. Keep asking questions. 🚀</i>
-</div>
+- **Security:** Wazuh, Burp Suite, Kali, packet analysis, log ingestion
+- **Testing:** Selenium WebDriver, TestNG, JUnit, regression and exploratory testing
+- **Languages:** Java, Python, C++, JavaScript
+- **Systems:** Linux, Windows Server, Docker, Git, TrueNAS, Pi-hole
